@@ -1,8 +1,14 @@
 import { useQuoteForm } from '@/features/quote-form/QuoteFormContext'
 import { useLocale } from '@/i18n/LocaleContext'
 
-const formCategories = ['Véhicules', 'Alimentation', 'Habillement', 'Autre'] as const
-const images = ['/images/categories/vehicules.jpg', '/images/categories/ciment.jpg', '/images/categories/habillement.jpg', '/images/categories/sourcing.jpg']
+const formCategories = ['Véhicules', 'Alimentation', 'Habillement', 'Autre', 'Alimentation'] as const
+const images = [
+  '/images/categories/vehicules.jpg',
+  '/images/categories/ciment.jpg',
+  '/images/categories/habillement.jpg',
+  '/images/categories/sourcing.jpg',
+  '/images/categories/alimentation.jpg',
+]
 
 export function Categories() {
   const { openDrawer } = useQuoteForm()
@@ -18,12 +24,12 @@ export function Categories() {
           const formCategory = formCategories[i]
           return (
             <button
-              key={formCategory}
+              key={category.label}
               type="button"
               onClick={() =>
                 openDrawer({
                   category: formCategory,
-                  sourcePage: `categories-${formCategory.toLowerCase()}`,
+                  sourcePage: `categories-${i}`,
                 })
               }
               className="relative block h-[260px] overflow-hidden rounded-xl text-left"

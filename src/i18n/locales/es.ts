@@ -149,12 +149,13 @@ export const es: typeof fr = {
 
   homeCategories: {
     title: '¿Qué podemos conseguirle?',
-    subtitle: 'Cuatro grandes categorías, y mucho más bajo pedido',
+    subtitle: 'Nuestras grandes categorías, y mucho más bajo pedido',
     items: [
       { label: 'Vehículos', placeholder: 'Vehículos' },
       { label: 'Materiales de construcción', placeholder: 'Alimentación' },
       { label: 'Ropa', placeholder: 'Ropa' },
       { label: 'Otro / Sourcing', placeholder: 'Sourcing a medida' },
+      { label: 'Provisiones alimentarias', placeholder: 'Alimentación' },
     ],
   },
 

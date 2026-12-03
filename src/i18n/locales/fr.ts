@@ -158,12 +158,13 @@ export const fr = {
 
   homeCategories: {
     title: 'Que pouvons-nous vous procurer ?',
-    subtitle: 'Quatre grandes catégories, et bien plus sur demande',
+    subtitle: 'Nos grandes catégories, et bien plus sur demande',
     items: [
       { label: 'Véhicules', placeholder: 'Véhicules' },
       { label: 'Ciment', placeholder: 'Alimentation' },
       { label: 'Habillement', placeholder: 'Habillement' },
       { label: 'Autre / Sourcing', placeholder: 'Sourcing sur-mesure' },
+      { label: 'Provisions alimentaires', placeholder: 'Alimentation' },
     ],
   },
 

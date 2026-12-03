@@ -149,12 +149,13 @@ export const en: typeof fr = {
 
   homeCategories: {
     title: 'What can we source for you?',
-    subtitle: 'Four major categories, and much more on request',
+    subtitle: 'Our major categories, and much more on request',
     items: [
       { label: 'Vehicles', placeholder: 'Vehicles' },
       { label: 'Building materials', placeholder: 'Food' },
       { label: 'Clothing', placeholder: 'Clothing' },
       { label: 'Other / Sourcing', placeholder: 'Custom sourcing' },
+      { label: 'Food provisions', placeholder: 'Food' },
     ],
   },
 
