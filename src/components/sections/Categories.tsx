@@ -19,7 +19,7 @@ export function Categories() {
       <h2 className="mb-3 text-center text-h2 text-ink">{t.homeCategories.title}</h2>
       <p className="mb-12 text-center text-base text-slate">{t.homeCategories.subtitle}</p>
 
-      <div className="grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-[22px]">
+      <div className="grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-[22px]">
         {t.homeCategories.items.map((category, i) => {
           const formCategory = formCategories[i]
           return (
